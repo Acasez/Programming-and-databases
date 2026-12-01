@@ -1,9 +1,9 @@
 [[Transport Layer]] security is a widely used [[Network Security|network security]] protocol supported by almost all browsers and web servers. TLS is considered a transport layer network, but sits in the application layer. It's integrated in [[QUIC]]
 
 It provides  
-- confidentiality - via [[Symmetric Key|symmetric key]] encryption
-- integrity - via [[Cryptography|cryptographic]] hashing
-- authentication - via [[Public Key|public key]] cryptography
+- [[Confidentiality|confidentiality]] - via [[Symmetric Key|symmetric key]] encryption
+- [[Integrity|integrity]] - via [[Cryptography|cryptographic]] hashing
+- [[Network Authentication|authentication]] - via [[Public Key|public key]] cryptography
 
 It uses an extra [[Handshake|handshake]] on top of the standard one, to share keys. 
 

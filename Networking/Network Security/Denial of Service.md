@@ -1,0 +1,1 @@
+A denial of Service (DoS) [[Attack|attack]] is a form of [[Network Security|network security]], targeting  [[Availability]]. DoS attacks are often done as DDoS attacks, Distributed Denial of Service. 

@@ -1,4 +1,4 @@
-For [[Network Security|network security]] in [[Wireless Networks|wireless network]], connections must [[Authentication|authenticate]] to a [[Access Points|access point]]. 
+For [[Network Security|network security]] in [[Wireless Networks|wireless network]], connections must [[Network Authentication|authenticate]] to a [[Access Points|access point]]. 
 
 Discovery -> Manual Authentication -> Session Key Distribution
 

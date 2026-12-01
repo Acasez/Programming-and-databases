@@ -1,0 +1,1 @@
+Salt is a technique that based on adding randomness to a [[Hash Function|hash]] to prevent [[Dictionary Attack|dictionary attacks]]. 

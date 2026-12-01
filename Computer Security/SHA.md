@@ -1,0 +1,1 @@
+SHA or standard hash algorithm is a [[Hash Function|hash]] algorithm. SHA has 3 versions. SHA 1 has a detected [[Hash Collision|hash collision]] problem and is no longer in use. SHA 2 and SHA 3 are used.

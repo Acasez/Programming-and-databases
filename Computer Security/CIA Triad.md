@@ -1,0 +1,1 @@
+The CIA triad is three main aspects of [[Computer Security]]; [[Availability]], [[Integrity]] and [[Confidentiality]]. 

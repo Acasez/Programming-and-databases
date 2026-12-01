@@ -1,0 +1,1 @@
+Owners in [[Computer Security|computer security]] are those who own [[Assets|assets]]

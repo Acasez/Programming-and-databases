@@ -1,0 +1,1 @@
+A form of [[Attack|attack]] on [[Computer Security|computer security]] to produce a [[Hash Collision]]. 

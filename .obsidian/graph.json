@@ -39,7 +39,7 @@
       "query": "path:\"Programming Languages\"  ",
       "color": {
         "a": 1,
-        "rgb": 6544355
+        "rgb": 716799
       }
     },
     {
@@ -137,7 +137,7 @@
       "query": "path:Software  ",
       "color": {
         "a": 1,
-        "rgb": 3462910
+        "rgb": 10079999
       }
     },
     {
@@ -153,6 +153,13 @@
         "a": 1,
         "rgb": 15342106
       }
+    },
+    {
+      "query": "path:\"Computer Security\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 16762823
+      }
     }
   ],
   "collapse-display": false,
@@ -165,6 +172,6 @@
   "repelStrength": 14.6597199609248,
   "linkStrength": 1,
   "linkDistance": 30,
-  "scale": 1.0000000000000409,
+  "scale": 0.7132754626224822,
   "close": false
 }
